@@ -1,4 +1,68 @@
-singleQuote: true
+# Prettier 配置文件
+# 更多信息请参考：https://prettier.io/docs/en/options.html
+
+# 指定 JSON Schema，用于提供配置文件的自动补全和验证
+$schema: 'https://json.schemastore.org/prettierrc'
+
+# 单行代码的最大长度，超出此长度会自动换行
+printWidth: 120
+
+# 每个缩进级别的空格数
+tabWidth: 2
+
+# 使用制表符而不是空格进行缩进
+useTabs: false
+
+# 在语句末尾添加分号
 semi: false
-printWidth: 100
+
+# 使用单引号而不是双引号
+singleQuote: true
+
+# 引用对象属性时的方式，'as-needed' 表示仅在需要时添加引号
+quoteProps: as-needed
+
+# 在 JSX 中使用单引号而不是双引号
+jsxSingleQuote: false
+
+# 在多行逗号分隔的结构中，尽可能在最后添加逗号（ES5 兼容）
 trailingComma: none
+
+# 在对象字面量中的括号之间添加空格
+bracketSpacing: true
+
+# 将多行 HTML（或 JSX、Vue、Angular）元素的 > 放在最后一行的末尾，而不是单独放在下一行
+bracketSameLine: false
+
+# 箭头函数参数，'avoid' 表示当只有一个参数时省略括号
+arrowParens: always
+
+# Markdown 文件的换行方式，'preserve' 表示保留原始换行
+proseWrap: preserve
+
+# HTML 空格敏感度，'css' 表示遵循 CSS display 属性的默认值
+htmlWhitespaceSensitivity: css
+
+# 在 .vue 文件中，<script> 和 <style> 标签中的代码是否缩进
+vueIndentScriptAndStyle: false
+
+# 嵌入式语言（如 Markdown 中的代码块）的格式化方式
+embeddedLanguageFormatting: auto
+
+# 维护现有的行尾符（LF/CRLF）
+endOfLine: auto
+
+# 特定文件的覆盖配置
+overrides:
+  # 针对 .md 文件的配置
+  - files: '*.md'
+    options:
+      # 覆盖 .md 文件的换行方式
+      proseWrap: preserve
+  # 针对 .json 和 .jsonc 文件的配置
+  - files:
+      - '*.json'
+      - '*.jsonc'
+    options:
+      # 覆盖 .json 和 .jsonc 文件的尾随逗号设置
+      trailingComma: none
