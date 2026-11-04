@@ -24,7 +24,9 @@
     "@electron-toolkit/preload": "^3.0.2",
     "@electron-toolkit/utils": "^4.0.0",
     "antd": "^6.3.1",
-    "electron-updater": "^6.3.9"
+    "electron-updater": "^6.3.9",
+    "three": "^0.184.0",
+    "three-mesh-bvh": "^0.9.10"
   },
   "devDependencies": {
     "@electron-toolkit/eslint-config-prettier": "^3.0.0",
@@ -48,14 +50,5 @@
     "sass": "^1.97.3",
     "typescript": "^5.9.3",
     "vite": "^7.2.6"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "@parcel/watcher",
-      "@swc/core",
-      "electron",
-      "electron-winstaller",
-      "esbuild"
-    ]
   }
 }

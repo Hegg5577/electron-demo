@@ -5,7 +5,7 @@
  * @LastEditTime: 2026-02-28 15:19:11
  * @Description:
  */
-import { app, shell, BrowserWindow, ipcMain } from 'electron'
+import { app, shell, BrowserWindow, ipcMain ,Notification} from 'electron'
 import { join } from 'path'
 import { electronApp, optimizer, is } from '@electron-toolkit/utils'
 import icon from '../../resources/icon.png?asset'
@@ -48,6 +48,10 @@ function createWindow(): void {
 app.whenReady().then(() => {
   // Set app user model id for windows
   electronApp.setAppUserModelId('com.electron')
+
+    // 随后直接调用即可，无需申请
+  const notification = new Notification({ title: '测试', body: '内容' });
+  notification.show();
 
   // 开发环境中默认通过 F12 键打开或关闭开发者工具
   // 生产环境中忽略 Command 或 Control + R 组合键。

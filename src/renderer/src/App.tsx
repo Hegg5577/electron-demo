@@ -7,16 +7,9 @@
  */
 import { Layout } from 'antd'
 
-const { Header, Sider, Content } = Layout
+import UndercutPanel from './components/UndercutPanel'
 
-const headerStyle: React.CSSProperties = {
-  textAlign: 'center',
-  color: '#fff',
-  height: 64,
-  paddingInline: 48,
-  lineHeight: '64px',
-  backgroundColor: '#4096ff'
-}
+const { Content } = Layout
 
 const contentStyle: React.CSSProperties = {
   textAlign: 'center',
@@ -24,13 +17,6 @@ const contentStyle: React.CSSProperties = {
   lineHeight: '120px',
   color: '#fff',
   backgroundColor: '#0958d9'
-}
-
-const siderStyle: React.CSSProperties = {
-  textAlign: 'center',
-  lineHeight: '120px',
-  color: '#fff',
-  backgroundColor: '#1677ff'
 }
 
 const layoutStyle = {
@@ -41,13 +27,9 @@ const layoutStyle = {
 function App(): React.JSX.Element {
   return (
     <Layout style={layoutStyle}>
-      <Sider width="25%" style={siderStyle}>
-        Sider
-      </Sider>
-      <Layout>
-        <Header style={headerStyle}>Header</Header>
-        <Content style={contentStyle}>Content</Content>
-      </Layout>
+      <Content style={contentStyle}>
+        <UndercutPanel />
+      </Content>
     </Layout>
   )
 }
